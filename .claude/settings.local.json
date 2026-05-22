@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Path \"c:\\\\Users\\\\steve\\\\to-do-app\\\\public\" -Force)",
+      "PowerShell(Move-Item \"c:\\\\Users\\\\steve\\\\to-do-app\\\\index.html\" \"c:\\\\Users\\\\steve\\\\to-do-app\\\\public\\\\index.html\")",
+      "PowerShell(Move-Item \"c:\\\\Users\\\\steve\\\\to-do-app\\\\style.css\" \"c:\\\\Users\\\\steve\\\\to-do-app\\\\public\\\\style.css\")",
+      "PowerShell(Move-Item \"c:\\\\Users\\\\steve\\\\to-do-app\\\\app.js\" \"c:\\\\Users\\\\steve\\\\to-do-app\\\\public\\\\app.js\")"
+    ]
+  }
+}
